@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nova — Creative Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= Header / Transparent Navbar ================= -->
+  <header class="navbar" role="banner" aria-label="Primary">
+    <div class="container">
+      <nav class="navbar-container" role="navigation" aria-label="Main">
+        <div class="nav-left">
+          <a class="nav-logo" href="#intro" aria-label="Nova home">
+            <span class="logo-badge">N</span>
+          </a>
+          <div class="nav-links" role="menubar" aria-label="Primary">
+            <a href="#intro" role="menuitem">Intro</a>
+            <a href="#about" role="menuitem">About</a>
+            <a href="#services" role="menuitem">Services</a>
+            <a href="#work" role="menuitem">Work</a>
+            <a href="#contact" role="menuitem">Contact</a>
+          </div>
+        </div>
+        <div class="contact-links" aria-label="Social">
+          <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M20 3H4a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h8.615v-6.96h-2.338v-2.725h2.338v-2c0-2.325 1.42-3.592 3.5-3.592q1.05-.003 2.095.107v2.42h-1.435c-1.128 0-1.348.538-1.348 1.325v1.735h2.697l-.35 2.725h-2.348V21H20a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1"/></svg></a>
+          <a href="#" aria-label="X"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M13.68 10.62 20.24 3h-1.55L13 9.62 8.45 3H3.19l6.88 10.01L3.19 21h1.55l6.01-6.99 4.8 6.99h5.24l-7.13-10.38Zm-2.13 2.47-.7-1-5.54-7.93H7.7l4.47 6.4.7 1 5.82 8.32H16.3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248m0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008m4.807-8.875a1.078 1.078 0 1 0 0 2.156 1.078 1.078 0 1 0 0-2.156"/><path d="M20.533 6.111A4.6 4.6 0 0 0 17.9 3.479a6.6 6.6 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.6 6.6 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.6 6.6 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71s0 2.753.056 3.71c.015.748.156 1.486.419 2.187a4.6 4.6 0 0 0 2.634 2.632 6.6 6.6 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.6 6.6 0 0 0 2.186-.419 4.6 4.6 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.6 6.6 0 0 0-.421-2.217m-1.218 9.532a5 5 0 0 1-.311 1.688 3 3 0 0 1-1.712 1.711 5 5 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a5 5 0 0 1-1.669-.311 3 3 0 0 1-1.719-1.711 5.1 5.1 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654s0-2.686.053-3.655a5 5 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5 5 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a5 5 0 0 1 1.67.311 3 3 0 0 1 1.712 1.712 5.1 5.1 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655s0 2.698-.043 3.654z"/></svg></a>
+          <a href="#" aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.026 2c-5.509 0-9.974 4.465-9.974 9.974 0 4.406 2.857 8.145 6.821 9.465.499.09.679-.217.679-.481 0-.237-.008-.865-.011-1.696-2.775.602-3.361-1.338-3.361-1.338-.452-1.152-1.107-1.459-1.107-1.459-.905-.619.069-.605.069-.605 1.002.07 1.527 1.028 1.527 1.028.89 1.524 2.336 1.084 2.902.829.091-.645.351-1.085.635-1.334-2.214-.251-4.542-1.107-4.542-4.93 0-1.087.389-1.979 1.024-2.675-.101-.253-.446-1.268.099-2.64 0 0 .837-.269 2.742 1.021a9.6 9.6 0 0 1 2.496-.336 9.6 9.6 0 0 1 2.496.336c1.906-1.291 2.742-1.021 2.742-1.021.545 1.372.203 2.387.099 2.64.64.696 1.024 1.587 1.024 2.675 0 3.833-2.33 4.675-4.552 4.922.355.308.675.916.675 1.846 0 1.334-.012 2.41-.012 2.737 0 .267.178.577.687.479C19.146 20.115 22 16.379 22 11.974 22 6.465 17.535 2 12.026 2" clip-rule="evenodd"/></svg></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="intro" class="intro-section">
+      <div class="container">
+        <div class="hero-frame">
+          <!-- Split background -->
+          <div class="hero-bg">
+            <div class="hero-bg-left" aria-hidden="true"></div>
+            <div class="hero-bg-right" aria-hidden="true"></div>
+          </div>
+          <!-- Foreground copy -->
+          <div class="hero-content">
+            <span class="headline-accent" aria-hidden="true"></span>
+            <h1 class="hero-title">
+              We provide creative<br />
+              solutions to turn your<br />
+              ideas into digital reality.
+            </h1>
+
+            <div class="intro-actions">
+              <a href="#about" class="intro-more-about">More About Us</a>
+              <button class="intro-play" aria-label="Play intro video">
+                <span class="play-icon">▶</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decorative side strip -->
+      <div class="intro-right-texture" aria-hidden="true"></div>
+    </section>
+
+    <!-- ================= Section 01: About (WHO WE ARE) ================= -->
+    <section id="about" class="section section-light about-section">
+      <div class="container">
+        <header class="about-head">
+          <span class="about-no">01</span>
+          <span class="about-eyebrow">WHO WE ARE</span>
+        </header>
+
+        <!-- Two-column lead -->
+        <div class="about-lead">
+          <h2>
+            Nova is a branding agency based in Somewhere. We shape brand
+            identities and design thoughtful digital experiences.
+          </h2>
+          <p>
+            Deleniti dolorem reiciendis repellat labore velit dolor nihil qui.
+            Deserunt sapiente odio quos quisquam dolorem cumque et omnis. Minima
+            quibusdam sequi consequatur magni non sunt est.
+          </p>
+        </div>
+
+        <!-- Cards grid 2×N -->
+        <div class="about-cards">
+          <article class="about-card">
+            <div class="about-card-head">
+              <span class="about-card-no">01.</span>
+              <h3>Define</h3>
+            </div>
+            <p>
+              Nemo cupiditate ab quibusdam quaerat impedit magni. Earum suscipit
+              ipsum laudantium. Quo delectus est. Maiores voluptas ab sit natus
+              veritatis ut. Debitis nulla cumque veritatis. Sunt suscipit
+              voluptas ipsa in tempora esse soluta sint aliquam rhoncus elit.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <div class="about-card-head">
+              <span class="about-card-no">02.</span>
+              <h3>Design</h3>
+            </div>
+            <p>
+              Quibusdam quis autem voluptatibus earum vel ex error ea magni.
+              Rerum quam quos. Aut asperiores sit mollitia. Rem neque et
+              voluptatem eos quia sed eligendi et. Eaque velit eligendi ut
+              magnam. Cumque ducimus laborum doloribus facere maxime vel earum
+              quidem enim suscipit.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <div class="about-card-head">
+              <span class="about-card-no">03.</span>
+              <h3>Build</h3>
+            </div>
+            <p>
+              Non ullam est vel facere et. Qui iusto optio nostrum corrupti et
+              dignissimos. Ipsam ipsam expedita aspernatur eos harum quo atque
+              tempore non. Magni saepe hic fuga cumque. Nihil itaque laborum
+              doloribus minus dolorum sint itaque animi et voluptatem. illum
+              nemo rerum voluptate.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <div class="about-card-head">
+              <span class="about-card-no">04.</span>
+              <h3>Launch</h3>
+            </div>
+            <p>
+              Nobis mollitia quo nulla sunt sit error repellat qui. Praesentium
+              minima consequatur. Aliquid aliquid aut. Asperiores sed temporibus
+              laboriosam delectus optio rerum reiciendis. Quas at illum. Dolores
+              itaque architecto. Magnam voluptatem aperiam. Velit omnis est.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Section 02: Services (WHAT WE DO) ================= -->
+    <section id="services" class="section section-light services-section">
+      <div class="container">
+        <header class="svc-head">
+          <span class="svc-no">02</span>
+          <span class="svc-eyebrow">WHAT WE DO</span>
+        </header>
+
+        <div class="svc-lead">
+          <h2>Our services are tailored to make your business grow and stand out.</h2>
+          <p>
+            Quia iusto totam facilis ut atque quidem quis maiores iure. Facilis
+            mollitia enim illo sed et totam commodi. Velit a recusandae sequi
+            consequatur est dolorum eaque.
+          </p>
+        </div>
+
+        <div class="svc-cards">
+          <article class="svc-card">
+            <div class="svc-icon" aria-hidden="true"></div>
+            <h3>Brand Identity</h3>
+            <p>
+              Quibusdam quis autem voluptatibus earum vel ex error ea magni.
+              Rerum quam quos. Aut asperiores sit mollitia. Rem neque et
+              voluptatem eos quia sed eligendi et. Eaque velit eligendi ut
+              magnam. Cumque ducimus laborum doloribus facere maxime vel earum
+              quidem enim suscipit.
+            </p>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-icon" aria-hidden="true"></div>
+            <h3>Product Design</h3>
+            <p>
+              Nemo cupiditate ab quibusdam quaerat impedit magni. Earum suscipit
+              ipsum laudantium. Quo delectus est. Maiores voluptas ab sit natus
+              veritatis ut. Debitis nulla cumque veritatis. Sunt suscipit
+              voluptas ipsa in tempora esse soluta sint aliquam rhoncus elit.
+            </p>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-icon" aria-hidden="true"></div>
+            <h3>Frontend Development</h3>
+            <p>
+              Perferendis quia nemo perspiciatis. Et amet aut ut sint quis culpa
+              quis impedit. Et id eum quae quae ea et. Et sed quae qui veritatis
+              deserunt. Facilis consequuntur qui aut deleniti. Autem ipsa ratione
+              dolorum consequuntur. Maxime unde eos quibusdam maxime excepturi.
+            </p>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-icon" aria-hidden="true"></div>
+            <h3>UX Research</h3>
+            <p>
+              Qui est non similique. Veniam cupiditate sit est dolores nobis
+              vitae illum. Sunt nulla voluptate sit corporis ullam esse id
+              minima optio. Perferendis aliquam placeat ratione magni nihil sed
+              hic aperiam aperiam. Totam nihil molestiae sed et possimus dolore
+              ipsa omnis aliquid. Ea et mollitia.
+            </p>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-icon" aria-hidden="true"></div>
+            <h3>E‑Commerce</h3>
+            <p>
+              Quos numquam et ea. Non fuga quidem pariatur. Repellendus
+              doloremque unde modi aut. Quo cumque porro eum saepe quibusdam
+              odit eligendi. Doloribus qui sit repellendus cupiditate. Sed porro
+              magnam dignissimos et facilis animi quis tempora. Rerum cum
+              molestiae.
+            </p>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-icon" aria-hidden="true"></div>
+            <h3>Illustration</h3>
+            <p>
+              Quasi in nulla maiores minus cupiditate tenetur ut officia sint.
+              Quis consequatur officiis dolor nulla fuga itaque cum aut. Ut ut
+              quis omnis dolor. Qui modi voluptatem eum. Minus numquam
+              consequatur incidunt vel maiores nostrum. Commodi dignissimos sed
+              laudantium aliquam tempora.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Section 03: Recent Works (dark) ================= -->
+    <section id="work" class="section section-dark work-section">
+      <div class="container">
+        <header class="work-head">
+          <span class="work-no">03</span>
+          <span class="work-eyebrow">RECENT WORKS</span>
+        </header>
+
+        <div class="work-lead">
+          <h2>
+            Here are some of our favorite projects we have done lately. Feel
+            free to check them out.
+          </h2>
+          <p>
+            Quia iusto totam facilis ut atque quidem quis maiores iure. Facilis
+            mollitia enim illo sed et totam commodi. Velit a recusandae sequi
+            consequatur est dolorum eaque.
+          </p>
+        </div>
+
+        <!-- Gallery -->
+        <div class="work-gallery">
+          <div class="w-tile wide"  aria-label="Project image"  style="background-image:url('images/projects/1.jpg')"></div>
+          <div class="w-tile"        aria-label="Project image"  style="background-image:url('images/projects/2.jpg')"></div>
+          <div class="w-tile"        aria-label="Project image"  style="background-image:url('images/projects/3.jpg')"></div>
+          <div class="w-tile"        aria-label="Project image"  style="background-image:url('images/projects/4.jpg')"></div>
+          <div class="w-tile"        aria-label="Project image"  style="background-image:url('images/projects/5.jpg')"></div>
+          <div class="w-tile"        aria-label="Project image"  style="background-image:url('images/projects/6.jpg')"></div>
+          <div class="w-tile"        aria-label="Project image"  style="background-image:url('images/projects/7.jpg')"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Section 04: Get In Touch ================= -->
+    <section id="contact" class="section section-light contact-section">
+      <div class="container">
+        <header class="contact-head">
+          <span class="contact-no">04</span>
+          <span class="contact-eyebrow">GET IN TOUCH</span>
+        </header>
+
+        <div class="contact-two-col">
+          <!-- Left: headline, email, CTA -->
+          <div class="contact-lead">
+	    <h2>
+	      Have an idea or a project in mind? Talk to us. Let’s work
+	      together and make something great. Drop us a line at
+	    </h2>
+	    <a class="contact-email" href="mailto:contact@example.com">contact@example.com</a>
+
+            <button class="btn btn-dark contact-cta" type="button">LET’S TALK</button>
+          </div>
+
+          <!-- Right: address, phones, subscribe -->
+          <aside class="contact-meta">
+	    <div class="meta-block">
+	      <h3>Where To Find Us</h3>
+	      <address>
+	        123 Example Street<br />
+	        Test City, Country<br />
+	        00000
+	      </address>
+	    </div>
+
+            <div class="meta-block">
+              <h3>Contact Infos</h3>
+              <p>
+                <a href="tel:+1000000000">+1 000 000 0000</a><br />
+                <a href="tel:+1000000001">+1 000 000 0001</a>
+              </p>
+            </div>
+
+            <div class="meta-block subscribe">
+              <h3>Subscribe</h3>
+              <form class="subscribe-form" action="#" method="post" novalidate>
+                <label class="sr-only" for="sub-email">Your Email Address</label>
+                <input id="sub-email" name="email" type="email" placeholder="Your Email Address" />
+                <button class="btn btn-accent" type="submit">SUBSCRIBE</button>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Footer ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-bottom">
+            <p>© <span id="year">2026</span> Gebaly. All rights reserved.</p>
+        </div>
+        <div class="footer-social" aria-label="Social links">
+          <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M20 3H4a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h8.615v-6.96h-2.338v-2.725h2.338v-2c0-2.325 1.42-3.592 3.5-3.592q1.05-.003 2.095.107v2.42h-1.435c-1.128 0-1.348.538-1.348 1.325v1.735h2.697l-.35 2.725h-2.348V21H20a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1"/></svg></a>
+          <a href="#" aria-label="X"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M13.68 10.62 20.24 3h-1.55L13 9.62 8.45 3H3.19l6.88 10.01L3.19 21h1.55l6.01-6.99 4.8 6.99h5.24l-7.13-10.38Zm-2.13 2.47-.7-1-5.54-7.93H7.7l4.47 6.4.7 1 5.82 8.32H16.3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248m0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008m4.807-8.875a1.078 1.078 0 1 0 0 2.156 1.078 1.078 0 1 0 0-2.156"/><path d="M20.533 6.111A4.6 4.6 0 0 0 17.9 3.479a6.6 6.6 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.6 6.6 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.6 6.6 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71s0 2.753.056 3.71c.015.748.156 1.486.419 2.187a4.6 4.6 0 0 0 2.634 2.632 6.6 6.6 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.6 6.6 0 0 0 2.186-.419 4.6 4.6 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.6 6.6 0 0 0-.421-2.217m-1.218 9.532a5 5 0 0 1-.311 1.688 3 3 0 0 1-1.712 1.711 5 5 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a5 5 0 0 1-1.669-.311 3 3 0 0 1-1.719-1.711 5.1 5.1 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654s0-2.686.053-3.655a5 5 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5 5 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a5 5 0 0 1 1.67.311 3 3 0 0 1 1.712 1.712 5.1 5.1 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655s0 2.698-.043 3.654z"/></svg></a>
+          <a href="#" aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.026 2c-5.509 0-9.974 4.465-9.974 9.974 0 4.406 2.857 8.145 6.821 9.465.499.09.679-.217.679-.481 0-.237-.008-.865-.011-1.696-2.775.602-3.361-1.338-3.361-1.338-.452-1.152-1.107-1.459-1.107-1.459-.905-.619.069-.605.069-.605 1.002.07 1.527 1.028 1.527 1.028.89 1.524 2.336 1.084 2.902.829.091-.645.351-1.085.635-1.334-2.214-.251-4.542-1.107-4.542-4.93 0-1.087.389-1.979 1.024-2.675-.101-.253-.446-1.268.099-2.64 0 0 .837-.269 2.742 1.021a9.6 9.6 0 0 1 2.496-.336 9.6 9.6 0 0 1 2.496.336c1.906-1.291 2.742-1.021 2.742-1.021.545 1.372.203 2.387.099 2.64.64.696 1.024 1.587 1.024 2.675 0 3.833-2.33 4.675-4.552 4.922.355.308.675.916.675 1.846 0 1.334-.012 2.41-.012 2.737 0 .267.178.577.687.479C19.146 20.115 22 16.379 22 11.974 22 6.465 17.535 2 12.026 2" clip-rule="evenodd"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
